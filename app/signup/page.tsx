@@ -13,14 +13,6 @@ const USE_CASES = [
   "Fraud Detection",
 ];
 
-const HEADCOUNT_OPTIONS = [
-  "1-10",
-  "11-50",
-  "51-200",
-  "201-1000",
-  "1000+",
-];
-
 export default function SignupPage() {
   return (
     <div className="min-h-screen bg-background font-sans">
@@ -33,7 +25,7 @@ export default function SignupPage() {
         <p className="mb-10 text-center text-sm text-stone-400">
           By submitting, I agree to{" "}
           <Link href="/privacy" className="text-brown underline">
-            Gutenberg&apos;s Privacy Policy
+            Sage&apos;s Privacy Policy
           </Link>
         </p>
         <SignupForm />
@@ -58,7 +50,7 @@ function SignupForm() {
 
     await submitWaitlist({
       email: formData.get("email") as string,
-      companyHeadcount: formData.get("headcount") as string,
+      companyHeadcount: "",
       useCases,
       otherDetails: (formData.get("other-details") as string) || "",
     });
@@ -87,19 +79,6 @@ function SignupForm() {
           placeholder="you@company.com"
           className="w-full rounded-lg border border-stone-200 bg-white px-4 py-3 text-sm text-foreground placeholder-stone-400 outline-none focus:border-brown"
         />
-      </FormField>
-
-      <FormField label="Company headcount" required>
-        <select
-          name="headcount"
-          required
-          className="w-full rounded-lg border border-stone-200 bg-white px-4 py-3 text-sm text-foreground outline-none focus:border-brown"
-        >
-          <option value="">Please select</option>
-          {HEADCOUNT_OPTIONS.map((opt) => (
-            <option key={opt} value={opt}>{opt}</option>
-          ))}
-        </select>
       </FormField>
 
       <fieldset>

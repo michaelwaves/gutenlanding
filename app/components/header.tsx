@@ -5,7 +5,7 @@ export default function Header() {
     <header className="fixed top-0 z-50 w-full border-b border-stone-200 bg-background/80 backdrop-blur-md">
       <nav className="mx-auto flex max-w-5xl items-center justify-between px-6 py-4">
         <Link href="/" className="font-serif text-xl font-medium text-foreground tracking-tight">
-          Gutenberg
+          Sage
         </Link>
         <Link
           href="/signup"

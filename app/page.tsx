@@ -65,7 +65,7 @@ function ProductScreenshot() {
       <div className="overflow-hidden rounded-xl border border-stone-200 shadow-lg">
         <Image
           src="/product.png"
-          alt="Gutenberg product interface"
+          alt="Sage product interface"
           width={1920}
           height={1080}
           className="w-full"
